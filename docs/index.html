@@ -7,13 +7,11 @@
   <style>
     :root {
       --bg: #ffffff;
-      --ink: #555555;
-      --text: #000000;
-      --border: #dddddd;
-      --indigo: #332288;
-      --teal: #44aa99;
-      --wine: #882255;
+      --text: #111111;
+      --muted: #555555;
+      --border: #d8d8d8;
       --card: #fafafa;
+      --accent: #111111;
     }
     * { box-sizing: border-box; }
     body {
@@ -31,18 +29,23 @@
     h1 {
       font-size: 24px;
       line-height: 1.3;
-      margin: 0 0 8px 0;
+      margin: 0 0 10px 0;
       color: var(--text);
     }
-    .subtitle {
-      color: var(--ink);
+    .authors {
+      color: var(--text);
       font-size: 14px;
+      margin: 0 0 4px 0;
+    }
+    .affiliation {
+      color: var(--muted);
+      font-size: 13px;
       margin: 0 0 28px 0;
     }
     .grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 16px;
+      gap: 14px;
       margin-bottom: 28px;
     }
     .card {
@@ -51,61 +54,65 @@
       color: inherit;
       background: var(--card);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--indigo);
-      border-radius: 6px;
+      border-left: 3px solid var(--accent);
+      border-radius: 4px;
       padding: 18px 20px;
       transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
     }
-    .card.teal { border-left-color: var(--teal); }
-    .card.wine { border-left-color: var(--wine); }
     .card:hover {
+      border-color: var(--accent);
       transform: translateY(-1px);
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
     }
     .tag {
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 700;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
       text-transform: uppercase;
-      color: var(--indigo);
-      margin-bottom: 4px;
+      color: var(--muted);
+      margin-bottom: 5px;
     }
-    .card.teal .tag { color: #2b7a6d; }
-    .card.wine .tag { color: var(--wine); }
     .card h2 {
       font-size: 17px;
       margin: 0 0 6px 0;
+      color: var(--text);
     }
     .card p {
       margin: 0;
       font-size: 14px;
-      color: var(--ink);
+      color: var(--muted);
     }
     footer {
       border-top: 1px solid var(--border);
       padding-top: 16px;
       font-size: 13px;
-      color: var(--ink);
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
     }
     footer a {
-      color: var(--indigo);
-      text-decoration: none;
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 2px;
     }
-    footer a:hover { text-decoration: underline; }
+    footer a:hover {
+      opacity: 0.7;
+    }
   </style>
 </head>
 <body>
   <main>
     <h1>A multiscale hybrid model of regulated cell death during SARS-CoV-2 infection</h1>
-    <p class="subtitle">
-      Maxim I. Miroshnichenko and Ilya R. Akberdin &middot;
+    <p class="authors">Maxim I. Miroshnichenko and Ilya R. Akberdin</p>
+    <p class="affiliation">
       Department of Computational Biology, Scientific Center for Genetics and Life Sciences,
-      Sirius University of Science and Technology, Sochi, Russia
+      Sirius University of Science and Technology, 354340 Sochi, Russia
     </p>
 
     <div class="grid">
       <a class="card" href="interactive_agent_scheme.html">
-        <div class="tag">S1 File &middot; Figure 1</div>
+        <div class="tag">S1 File — Figure 1</div>
         <h2>Interactive Multicellular Tissue Architecture Diagram</h2>
         <p>
           SBGN Process Description map of the stratified oropharyngeal epithelium, vascularized stroma,
@@ -114,8 +121,8 @@
         </p>
       </a>
 
-      <a class="card teal" href="interactive_scheme.html">
-        <div class="tag">S2 File &middot; Figure 2</div>
+      <a class="card" href="interactive_scheme.html">
+        <div class="tag">S2 File — Figure 2</div>
         <h2>Interactive Intracellular Signaling and Cell Death Network</h2>
         <p>
           Complete 84-equation epithelial ODE network in SBGN Process Description format covering receptor
@@ -124,8 +131,8 @@
         </p>
       </a>
 
-      <a class="card wine" href="interactive_phase_3d.html">
-        <div class="tag">S3 File &middot; Figure 10</div>
+      <a class="card" href="interactive_phase_3d.html">
+        <div class="tag">S3 File — Figure 10</div>
         <h2>Interactive 3D Outcome Regime Map</h2>
         <p>
           Rotatable 3D parameter-space phase cube showing the four unsupervised mucosal infection outcome
@@ -135,11 +142,8 @@
     </div>
 
     <footer>
-      Source code and database:
-      <a href="https://github.com/maellomir/sarscov2-multiscale-cell-death-model">GitHub</a>
-      &middot;
-      Archived release v1.0.0:
-      <a href="https://doi.org/10.5281/zenodo.25831145">Zenodo DOI 10.5281/zenodo.25831145</a>
+      <span>Source code and database: <a href="https://github.com/maellomir/sarscov2-multiscale-cell-death-model">GitHub</a></span>
+      <span>Archived on Zenodo: <a href="https://doi.org/10.5281/zenodo.25831145">DOI 10.5281/zenodo.25831145</a></span>
     </footer>
   </main>
 </body>
