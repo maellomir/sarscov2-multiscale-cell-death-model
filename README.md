@@ -25,7 +25,6 @@ release_code/
 ├── Project.toml                        # Julia package dependencies
 ├── Manifest.toml                       # Exact pinned Julia dependency graph
 ├── requirements.txt                    # Python dependencies for postprocessing and figures
-├── scientific_visual_style.yaml        # Color palette, typography, and stroke specification
 ├── LICENSE                             # MIT open-source license
 ├── CITATION.cff                        # Citation metadata
 ├── src/                                # Core Julia multiscale model

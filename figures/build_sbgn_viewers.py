@@ -26,7 +26,7 @@ from pathlib import Path
 SVG_NS = "http://www.w3.org/2000/svg"
 XLINK_NS = "http://www.w3.org/1999/xlink"
 
-# Paul Tol Muted palette (scientific_visual_style.yaml, canonical series_order)
+# Paul Tol Muted palette (canonical series order)
 TOL_SERIES = [
     ("indigo", "#332288"),
     ("teal",   "#44AA99"),

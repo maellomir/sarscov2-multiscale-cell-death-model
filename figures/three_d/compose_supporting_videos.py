@@ -2,7 +2,7 @@
 """Strict journal-style 1920x1080 (16:9) compositor for Supporting Videos S1–S5
 and 2x2 publication plate builder for Figure 3 & Figure 15.
 
-Matches scientific_visual_style.yaml (Newt + Paul Tol Muted) and the approved
+Uses the Paul Tol Muted palette for the
 `preview_video_dashboard_1920x1080.png` / `preview_article_layout.png` layout:
   - Pure #FFFFFF canvas, zero rounded corners, monochrome #000000/#555555/#DDDDDD chrome
   - Top bar: bold title + live timestamp `t = XX.X / 120 h` + sharp #555555 progress bar

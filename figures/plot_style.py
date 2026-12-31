@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Shared vector-SVG plotting primitives, statistical utilities, and standardized CSV loaders
-compliant with scientific_visual_style.yaml (Newt + Paul Tol Muted).
+using the Paul Tol Muted palette and Helvetica typography.
 """
 
 from __future__ import annotations
@@ -14,7 +14,7 @@ from html import escape
 from pathlib import Path
 from typing import Callable, Iterable, Sequence
 
-# ── Visual Style Tokens (scientific_visual_style.yaml) ────────────────────────
+# Visual style tokens (Paul Tol Muted palette)
 C_BG = "#FFFFFF"
 C_INK = "#555555"
 C_TEXT_PRI = "#000000"

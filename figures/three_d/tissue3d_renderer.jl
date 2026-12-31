@@ -1,7 +1,7 @@
 # tissue3d_renderer.jl — Standalone multithreaded 3D ray-caster and volumetric PDE renderer in pure Julia
 # (zero external graphics/GPU/X11 dependencies; full native 207x207x104 PDE grid without downsampling).
 #
-# Visual palette and lighting strictly follow scientific_visual_style.yaml (Paul Tol Muted).
+# Visual palette and lighting (Paul Tol Muted).
 #
 #
 
@@ -53,7 +53,7 @@ end
     return stops[N].col
 end
 
-# Canonical architectural tokens (scientific_visual_style.yaml)
+# Visual style tokens
 const COL_GLASS_FILL  = hex_rgb("#88CCEE")
 const COL_GRID_MAJOR  = hex_rgb("#4E88B8")
 const COL_GRID_MICRO  = hex_rgb("#6BA3CF")
