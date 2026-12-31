@@ -1,0 +1,5 @@
+time_h,hotspots_per_100_cells,mean_hotspot_area_um2,note
+3,1.88,1.74,Sparse objects at this point include signals selected by the automatic image threshold
+4.5,7.55,2.26,
+6,12.27,2.36,
+7.5,19.75,2.47,

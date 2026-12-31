@@ -1,0 +1,5 @@
+regime,regime_label,n_tissues_all,n_narrow,n_wide,survival_pct_median,auc_v_median,stroma_damp_p95_median,mac_act_peak_median
+rapid_containment,I. Rapid IFN control,319,5,314,100,9.851508e-05,0,0
+focal_clearance,II. Controlled local clearance,395,274,121,53.475,7.362081,143.3499,7.7
+viral_persistence,III. Viral persistence / escape,219,70,149,99.825,1.765501,0.7915889,0
+hyperinflammatory,IV. Severe inflammatory damage,67,1,66,0.81875,7.271431,177.4933,24.4

@@ -1,0 +1,4 @@
+cloud_mode,n_samples,n_viable_homeostasis,n_pass_all_75,pass_rate_pct,min_n_fail,median_n_fail,p90_n_fail,min_j,median_j
+pm10pct,150,150,0,0.0,1,5,7,0.016276628,1.1205546
+pm30pct,150,150,0,0.0,5,12,16,0.36259627,11.39732
+wide_x4,150,150,0,0.0,23,29,36,20.016305,78.337172

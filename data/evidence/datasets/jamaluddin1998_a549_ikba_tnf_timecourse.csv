@@ -1,0 +1,7 @@
+analyte,time_min,remaining_percent,lost_percent,sd_percent,note
+IkBa_cytoplasmic,0,100.0,0.0,,Untreated control
+IkBa_cytoplasmic,15,26.0,74.0,2.6,Lowest measured point
+IkBa_cytoplasmic,30,54.0,46.0,4.6,Recovery attributed to NF-kB-driven resynthesis
+IkBa_cytoplasmic,60,73.0,27.0,3.0,
+IkBa_cytoplasmic,120,80.0,20.0,4.0,
+IkBa_cytoplasmic,240,85.0,15.0,5.0,

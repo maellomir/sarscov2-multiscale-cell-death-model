@@ -1,0 +1,39 @@
+axis_id,manifest_idx,module,param,status_code,v0,box_lo,box_hi,eff_lo,eff_hi,pt_idx,branch,is_bisect,val,fold_over_v0,d_prior_self,viable_frozen,n_fail_frozen,j_frozen,max_miss_frozen,worst_frozen,viable_reopt,n_fail_reopt,j_reopt,j_total_with_prior,max_miss_reopt,worst_reopt,top_compensators,n_evals,wall_s
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,1,left,0,0,0,0,1,1,10,10,ros_lethal_threshold,1,1,10,10,10,ros_lethal_threshold,NONE,217,5065.8294
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,2,left,0,3.4403771e-10,0.0021502357,0,1,1,10,10,ros_lethal_threshold,1,1,10,10,10,ros_lethal_threshold,NONE,77,1264.6824
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,3,left,0,7.2221725e-10,0.0045138578,0,1,1,10,10,ros_lethal_threshold,1,1,10,10,10,ros_lethal_threshold,NONE,77,1266.8462
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,4,left,0,1.4778742e-09,0.0092367139,0,1,1,10,10,ros_lethal_threshold,1,1,10,10,10,ros_lethal_threshold,NONE,77,1151.9205
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,5,left,0,2.9425654e-09,0.018391034,0,1,1,10,10,ros_lethal_threshold,1,1,10,10,10,ros_lethal_threshold,NONE,77,1176.4555
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,6,left,0,5.6883291e-09,0.035552057,0,1,1,10,10,ros_lethal_threshold,1,1,10,10,10,ros_lethal_threshold,NONE,77,1191.9937
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,7,left,0,1.0647407e-08,0.066546291,0,1,1,10,10,ros_lethal_threshold,1,1,10,10,10,ros_lethal_threshold,NONE,77,1196.027
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,8,left,0,1.9231704e-08,0.12019815,0,1,1,10,10,ros_lethal_threshold,1,1,10,10,10,ros_lethal_threshold,NONE,77,1379.3071
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,9,left,0,3.336866e-08,0.20855413,0,1,1,10,10,ros_lethal_threshold,1,6,1.5045738,1.5045738,1.1731081,tnf_alone_death_time,K50_isgf3_inhib_vrna=5.97x; K50_baxbak_ros=0.169x; n_vrna_rep=3x; k_abaxbak_deact=0.356x,76,3324.5412
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,10,left,0,5.5263811e-08,0.34539882,0,1,1,10,10,ros_lethal_threshold,1,2,0.30171487,0.30171487,0.235357,vrna_accumulation_slowdown,K50_baxbak_ros=0.212x; n_vrna_rep=3x; K50_isgf3_inhib_vrna=2.32x; k_abaxbak_deact=0.553x,181,8802.2746
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,11,left,1,6.9142946e-08,0.43214341,0,1,1,10,10,ros_lethal_threshold,1,2,0.30227837,0.30227837,0.2359205,vrna_accumulation_slowdown,K50_baxbak_ros=0.212x; k_abaxbak_deact=0.553x; n_vrna_rep=1.77x; K50_isgf3_inhib_vrna=1.77x,131,6375.437
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,12,left,1,7.7339507e-08,0.48337192,0,1,1,0.23052717,0.23052717,ros_lethal_threshold,1,0,0,0,0,NONE,K50_baxbak_ros=0.522x,3,46.207534
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,13,left,0,8.6507732e-08,0.54067333,0,1,1,0.075823004,0.075823004,ros_lethal_threshold,1,0,0,0,0,NONE,K50_baxbak_ros=0.522x,14,927.88798
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,14,left,0,1.2570498e-07,0.78565613,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,19.482828
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,2,center,0,1.6e-07,1,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,0
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,2,right,0,2.9232023e-07,1.8270015,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,19.263527
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,3,right,0,7.4357394e-07,4.6473371,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.5176
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,4,right,0,2.2778511e-06,14.236569,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.636489
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,5,right,0,8.0334915e-06,50.209322,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.369823
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,6,right,0,3.1827024e-05,198.9189,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.748611
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,3,right,0,7.4745061e-05,467.15663,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.688076
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,4,right,0,0.00013934084,870.88026,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.03767
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,7,right,0,0.00013940876,871.30473,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.213642
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,5,right,0,0.00029405953,1837.8721,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.108398
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,8,right,0,0.00066752953,4172.0596,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.620794
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,6,right,0,0.00068171893,4260.7433,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.024826
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,7,right,0,0.0017079443,10674.652,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.090732
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,9,right,0,0.0034643801,21652.376,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,18.353662
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,8,right,0,0.0045754124,28596.328,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.730725
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,9,right,0,0.013007548,81297.178,0,1,1,0.0527998,0.0527998,ros_lethal_threshold,1,0,0,0,0,NONE,K50_baxbak_ros=2.01x,48,1464.1612
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,10,right,0,0.019356808,120980.05,0,1,1,0.11905249,0.11905249,ros_lethal_threshold,1,0,0,0,0,NONE,K50_baxbak_ros=1.92x,13,895.67656
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,10,right,0,0.039020524,243878.27,0,1,1,0.23589339,0.23589339,ros_lethal_threshold,1,0,0,0,0,NONE,K50_baxbak_ros=2.01x,2,32.527814
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,11,right,0,0.1158041,723775.65,0,1,1,0.41719565,0.41719565,ros_lethal_threshold,1,0,0,0,0,NONE,K50_baxbak_ros=1.92x,3,49.821084
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,11,right,0,0.12296292,768518.28,0,1,1,0.42719279,0.42719279,ros_lethal_threshold,1,0,0,0,0,NONE,K50_baxbak_ros=2.01x,2,32.314663
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,12,right,0,0.40556165,2534760.3,0,1,1,0.62609119,0.62609119,ros_lethal_threshold,1,0,0,0,0,NONE,K50_baxbak_ros=2.01x,2,32.506984
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,12,right,0,0.73845769,4615360.6,0,1,1,0.72597302,0.72597302,ros_lethal_threshold,1,0,0,0,0,NONE,K50_baxbak_ros=3.67x,13,838.7731
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,13,right,0,1.3958108,8723817.8,0,1,1,0.83208421,0.83208421,ros_lethal_threshold,1,0,0,0,0,NONE,K50_baxbak_ros=4.06x,46,1421.2476
+80,80,stress,k_baxbak_act_ros,calibrated_indirect,1.6e-07,0,5,0,5,14,right,0,5,31250000,0,1,1,1.0447446,1.0447446,ros_lethal_threshold,1,0,0,0,0,NONE,K50_baxbak_ros=4.06x,2,32.991453

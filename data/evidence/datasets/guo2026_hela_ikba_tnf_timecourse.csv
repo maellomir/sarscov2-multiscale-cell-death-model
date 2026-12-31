@@ -1,0 +1,8 @@
+analyte,time_min,remaining_percent,lost_percent,sem_percent,n,note
+IkBa_total,0,100.0,0.0,,4,Normalised to HSP90 and then to the mean pre-stimulus level of 1.00483
+IkBa_total,5,88.0,12.0,,4,
+IkBa_total,10,67.8,32.2,,4,
+IkBa_total,12,48.5,51.5,,4,
+IkBa_total,15,41.1,58.9,,4,
+IkBa_total,30,9.0,91.0,1.03,4,
+IkBa_total,60,6.5,93.5,1.44,3,Last measured point; the true minimum may lie later

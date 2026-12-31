@@ -1,0 +1,5 @@
+regime,n_seeds,deaths_mean,deaths_sd,necroptosis_mean,necroptosis_sd,apoptosis_mean,apoptosis_sd,pyroptosis_mean,pyroptosis_sd,pyroptosis_share_pct,secondary_necrosis_mean,stroma_damp_p95_mean,stroma_damp_p95_sd,auc_v_mean
+baseline,12,354.0833,22.24434,352,22.61938,2.083333,2.193309,0,0,0,2,81.47766,12.07197,7.464127
+gate2_only,12,353.75,22.46664,352,22.9228,0,0,1.75,1.959824,0.4946996,0,82.29139,12.50511,7.463383
+gate1_mlkl_ko,12,65.5,11.04948,0,0,65.5,11.04948,0,0,0,22.66667,10.02893,2.97874,19.68424
+both_gates_pyro,12,55.58333,11.20437,0,0,0,0,55.58333,11.20437,100,0,19.26679,2.808999,19.961

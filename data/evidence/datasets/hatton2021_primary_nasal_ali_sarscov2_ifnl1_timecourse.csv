@@ -1,0 +1,19 @@
+time_hpi,observation_type,observation_index,value,status,measurement,normalization,source_panel
+0,not_detected,,,ND,IFNL1,18S,Fig. 4a
+6,not_detected,,,ND,IFNL1,18S,Fig. 4a
+24,individual_point,1,1.9054656004805346e-07,detected,IFNL1,18S,Fig. 4a
+24,individual_point,2,1.2784031957670671e-06,detected,IFNL1,18S,Fig. 4a
+24,individual_point,3,3.0199570898106452e-06,detected,IFNL1,18S,Fig. 4a
+24,individual_point,4,1.6852588684947957e-05,detected,IFNL1,18S,Fig. 4a
+24,sem_errorbar_lower,,1.4454456665445531e-06,digitized,IFNL1,18S,Fig. 4a
+24,sem_errorbar_upper,,9.1201169781551041e-06,digitized,IFNL1,18S,Fig. 4a
+48,individual_point,1,0.0001063325904377408,detected,IFNL1,18S,Fig. 4a
+48,individual_point,2,0.00018478502805743975,detected,IFNL1,18S,Fig. 4a
+48,individual_point,3,0.00016343083211654396,detected,IFNL1,18S,Fig. 4a
+48,individual_point,4,0.00085769500155410267,detected,IFNL1,18S,Fig. 4a
+48,sem_errorbar_lower,,0.00016343083211654396,digitized,IFNL1,18S,Fig. 4a
+48,sem_errorbar_upper,,0.00052480680159457485,digitized,IFNL1,18S,Fig. 4a
+72,individual_point,1,0.00025118890586142418,detected,IFNL1,18S,Fig. 4a
+72,individual_point,2,0.0002840097453840371,detected,IFNL1,18S,Fig. 4a
+72,individual_point,3,0.00041051958234646188,detected,IFNL1,18S,Fig. 4a
+72,individual_point,4,0.00041051958234646188,detected,IFNL1,18S,Fig. 4a

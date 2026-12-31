@@ -1,0 +1,5 @@
+regime,regime_label,n_tissues,deaths_mean,nec_inf_mean,nec_byst_mean,apo_inf_mean,apo_byst_mean,pyro_tot_mean,sec_nec_mean,pct_dom_necro,pct_dom_inf_apo,pct_dom_byst_apo,pct_pyro_niche,pct_abortive
+rapid_containment,I. Rapid IFN control,314,3.76196,2.933616,0,0.333121,0.4904459,0.00477707,0.6576433,18.47134,1.910828,0.3184713,0,79.29936
+focal_clearance,II. Controlled local clearance,121,373.2074,320.3413,0,30.29174,22.57355,0.0008264463,33.68512,92.56198,7.438017,0,0,0
+viral_persistence,III. Viral persistence / escape,149,45.98859,35.08188,0,10.7906,0.05033557,0.06577181,4.94094,26.84564,18.12081,0,0.6711409,54.36242
+hyperinflammatory,IV. Severe inflammatory damage,66,744.5921,262.401,0,103.685,378.4682,0.03787879,361.2022,25.75758,0,74.24242,0,0

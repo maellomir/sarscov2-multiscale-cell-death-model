@@ -1,0 +1,30 @@
+axis_id,manifest_idx,module,param,status_code,v0,box_lo,box_hi,eff_lo,eff_hi,pt_idx,branch,is_bisect,val,fold_over_v0,d_prior_self,viable_frozen,n_fail_frozen,j_frozen,max_miss_frozen,worst_frozen,viable_reopt,n_fail_reopt,j_reopt,j_total_with_prior,max_miss_reopt,worst_reopt,top_compensators,n_evals,wall_s
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,1,left,0,0.01,0.033333333,0,1,1,0.31845373,0.31845373,eclipse_time,1,2,0.16144601,0.16144601,0.13976194,eclipse_time,k_vir_asm=1.92x,77,1676.979
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,2,left,0,0.014578318,0.048594392,0,1,1,0.22314355,0.22314355,eclipse_time,1,1,4.4408921e-16,4.4408921e-16,4.4408921e-16,eclipse_time,k_vir_asm=1.92x,182,2743.7235
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,3,left,1,0.015971699,0.053238995,0,1,1,0.18232156,0.18232156,eclipse_time,1,0,0,0,0,NONE,k_vir_asm=1.92x,3,59.671381
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,4,left,1,0.017498257,0.058327525,0,1,1,0.16126815,0.16126815,eclipse_time,1,0,0,0,0,NONE,k_vir_asm=1.92x,3,58.691149
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,5,left,0,0.021003042,0.070010139,0,1,1,0.09531018,0.09531018,eclipse_time,1,0,0,0,0,NONE,k_vir_asm=1.92x,13,860.50989
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,6,left,0,0.029881024,0.099603412,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.680522
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,7,left,0,0.04194294,0.1398098,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.325228
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,8,left,0,0.058023655,0.19341218,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.709426
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,9,left,0,0.079005683,0.26335228,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.585604
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,10,left,0,0.10570294,0.35234314,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.722217
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,11,left,0,0.13865082,0.46216941,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.345933
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,12,left,0,0.17774711,0.59249038,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.082086
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,13,left,0,0.22162841,0.73876137,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.090145
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,14,left,0,0.26640139,0.88800464,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,18.982371
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,15,center,0,0.3,1,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,0
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,2,right,0,0.33097201,1.10324,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,18.874213
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,3,right,0,0.38538277,1.2846092,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,17.034154
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,4,right,0,0.46254638,1.5418213,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.180034
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,5,right,0,0.56805686,1.8935229,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.419876
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,6,right,0,0.71098947,2.3699649,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.313559
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,7,right,0,0.9045713,3.0152377,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.896989
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,8,right,0,1.1676947,3.8923155,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.769208
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,9,right,0,1.527276,5.09092,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.068333
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,10,right,0,2.0217676,6.7392252,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.335632
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,11,right,1,2.3391471,7.7971569,0,1,1,0.10419482,0.10419482,peak_assembled_particles,1,0,0,0,0,NONE,k_vir_asm=1.35x,55,1524.4846
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,12,right,1,2.5160582,8.3868607,0,1,1,0.17709987,0.17709987,peak_assembled_particles,1,0,0,0,0,NONE,k_vir_asm=1.35x,3,66.933363
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,1,right,0,2.7063492,9.021164,0,1,1,0.250005,0.250005,peak_assembled_particles,1,0,0,0,0,NONE,k_vir_asm=1.44x; k_zbp1_syn_isgf3=0.881x; k_zna_syn_vrna=0.943x; k_mlkl_act_anec=1.06x,2,98.083273
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,14,right,0,3.6606155,12.202052,0,1,1,0.55202919,0.55202919,peak_assembled_particles,1,0,0,0,0,NONE,k_vir_asm=1.92x; k_zbp1_syn_isgf3=0.522x; k_zna_syn_vrna=0.741x; k_mlkl_act_anec=1.35x,43,1714.6279
+7,7,virus,k_vir_exp,calibrated_indirect,0.3,0.01,5,0.01,5,15,right,0,5,16.666667,0,1,1,0.86383082,0.86383082,peak_assembled_particles,1,1,0.21772603,0.21772603,0.21772603,peak_assembled_particles,k_vir_asm=1.92x; k_zbp1_syn_isgf3=0.522x; k_zna_syn_vrna=0.741x; k_mlkl_act_anec=1.35x,76,1992.6241

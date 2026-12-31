@@ -1,0 +1,22 @@
+axis_id,manifest_idx,module,param,status_code,v0,box_lo,box_hi,eff_lo,eff_hi,pt_idx,branch,is_bisect,val,fold_over_v0,d_prior_self,viable_frozen,n_fail_frozen,j_frozen,max_miss_frozen,worst_frozen,viable_reopt,n_fail_reopt,j_reopt,j_total_with_prior,max_miss_reopt,worst_reopt,top_compensators,n_evals,wall_s
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,1,center,0,2,1,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,0
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,2,right,0,2.0388751,1.0194375,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,77.4774
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,3,right,0,2.1005945,1.0502972,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,26.291449
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,4,right,0,2.1770717,1.0885359,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,19.128501
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,5,right,0,2.2665089,1.1332545,0,1,1,0.0010429565,0.0010429565,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x,109,5731.7494
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,6,right,0,2.3684032,1.1842016,0,1,1,0.0098318073,0.0098318073,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x,2,33.263672
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,7,right,0,2.4828279,1.2414139,0,1,1,0.01884205,0.01884205,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x,2,34.557319
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,8,right,0,2.6101973,1.3050986,0,1,1,0.027941686,0.027941686,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x,2,37.568915
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,9,right,0,2.7511688,1.3755844,0,1,1,0.037028521,0.037028521,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x,2,35.916886
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,10,right,0,2.9065981,1.4532991,0,1,1,0.046022022,0.046022022,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x,2,41.797151
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,11,right,0,3.0775199,1.53876,0,1,1,0.054858316,0.054858316,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x,2,35.694428
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,12,right,0,3.2651409,1.6325704,0,1,1,0.063486843,0.063486843,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x,2,35.338656
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,13,right,0,3.470842,1.735421,0,1,1,0.071867946,0.071867946,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x; k_aikk_deact=0.852x,145,6805.3953
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,14,right,0,3.6961859,1.848093,0,1,1,0.079971048,0.079971048,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x; k_aikk_deact=0.852x,2,30.736988
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,15,right,0,3.9429284,1.9714642,0,1,1,0.087773207,0.087773207,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x; k_aikk_deact=0.852x,2,31.603882
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,16,right,0,4.2130338,2.1065169,0,1,1,0.095257939,0.095257939,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x; k_aikk_deact=0.852x,2,30.422766
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,17,right,0,4.5086939,2.254347,0,1,1,0.10241423,0.10241423,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x; k_aikk_deact=0.852x,2,30.673996
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,18,right,0,4.8323498,2.4161749,0,1,1,0.10923569,0.10923569,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x; k_aikk_deact=0.852x,2,31.97022
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,19,right,0,5.1867172,2.5933586,0,1,1,0.11571983,0.11571983,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x; k_aikk_deact=0.852x,2,31.35835
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,20,right,0,5.5748153,2.7874076,0,1,1,0.12186744,0.12186744,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x; k_aikk_deact=0.852x,2,30.682634
+3,3,virus,n_vrna_rep,calibrated_indirect,2,2,6,2,6,21,right,0,6,3,0,1,1,0.12768202,0.12768202,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=1.42x; k_aikk_deact=0.852x,2,32.093667

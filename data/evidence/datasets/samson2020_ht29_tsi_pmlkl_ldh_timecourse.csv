@@ -1,0 +1,13 @@
+analyte,time_h,value,sd,unit,note
+pMLKL_over_MLKL,0,0.54,0.39,% of the 6 h value,Four independent experiments
+pMLKL_over_MLKL,1.5,2.91,1.41,% of the 6 h value,Four independent experiments
+pMLKL_over_MLKL,3,27.76,11.71,% of the 6 h value,Four independent experiments
+pMLKL_over_MLKL,4.5,75.92,11.40,% of the 6 h value,Four independent experiments
+pMLKL_over_MLKL,6,100,,% of the 6 h value,Normalisation reference
+pMLKL_over_MLKL,7.5,95.81,9.30,% of the 6 h value,Four independent experiments
+LDH_release,0,0.00,,% of full lysis,Nine experiments; mean only
+LDH_release,1.5,3.04,,% of full lysis,Nine experiments; mean only
+LDH_release,3,0.37,,% of full lysis,Nine experiments; mean only
+LDH_release,4.5,1.72,,% of full lysis,Nine experiments; mean only
+LDH_release,6,8.71,,% of full lysis,Nine experiments; mean only
+LDH_release,7.5,25.68,,% of full lysis,Nine experiments; mean only

@@ -1,0 +1,22 @@
+axis_id,manifest_idx,module,param,status_code,v0,box_lo,box_hi,eff_lo,eff_hi,pt_idx,branch,is_bisect,val,fold_over_v0,d_prior_self,viable_frozen,n_fail_frozen,j_frozen,max_miss_frozen,worst_frozen,viable_reopt,n_fail_reopt,j_reopt,j_total_with_prior,max_miss_reopt,worst_reopt,top_compensators,n_evals,wall_s
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,1,center,0,2,1,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,0
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,2,right,0,2.0388751,1.0194375,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,83.013402
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,3,right,0,2.1005945,1.0502972,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,25.334844
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,4,right,0,2.1770717,1.0885359,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,27.299268
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,5,right,0,2.2665089,1.1332545,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,28.801762
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,6,right,0,2.3684032,1.1842016,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,32.52826
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,7,right,0,2.4828279,1.2414139,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,28.046468
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,8,right,0,2.6101973,1.3050986,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,21.590744
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,9,right,0,2.7511688,1.3755844,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,19.079252
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,10,right,0,2.9065981,1.4532991,0,1,1,0.24182682,0.24182682,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=2.01x,13,972.55532
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,11,right,0,3.0775199,1.53876,0,1,1,0.55288488,0.55288488,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=2.01x,2,35.459017
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,12,right,0,3.2651409,1.6325704,0,1,1,0.89473555,0.89473555,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=4.06x,13,857.00164
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,13,right,0,3.470842,1.735421,0,1,1,1.269873,1.269873,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=4.06x,2,35.656419
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,14,right,0,3.6961859,1.848093,0,1,1,1.6811174,1.6811174,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=8.17x,13,841.25687
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,15,right,0,3.9429284,1.9714642,0,1,1,2.1316399,2.1316399,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=16.8x,3,49.997156
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,16,right,0,4.2130338,2.1065169,0,1,1,2.624994,2.624994,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=16.8x,2,33.317208
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,17,right,0,4.5086939,2.254347,0,1,1,3.1651517,3.1651517,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=33.8x,13,797.76795
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,18,right,0,4.8323498,2.4161749,0,1,1,3.7565454,3.7565454,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=69x,3,48.292526
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,19,right,0,5.1867172,2.5933586,0,1,1,4.4041154,4.4041154,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=143x,3,49.87038
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,20,right,0,5.5748153,2.7874076,0,1,1,5.1133623,5.1133623,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=250x,3,48.601558
+77,77,stress,n_ros_damp,calibrated_indirect,2,2,6,2,6,21,right,0,6,3,0,1,1,5.890407,5.890407,ros_under_damp_1ug,1,0,0,0,0,NONE,s_ros_damp=250x; k_ros_deg=0.497x,17,844.14021

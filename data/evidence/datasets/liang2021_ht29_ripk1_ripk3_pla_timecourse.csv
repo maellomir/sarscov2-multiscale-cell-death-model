@@ -1,0 +1,6 @@
+time_h,pla_0to2_pct,pla_3to5_pct,pla_6to10_pct,pla_11to20_pct,pla_over20_pct,cells_with_at_least_3_PLA_pct,source,method,notes
+0,100,0,0,0,0,0,Liang et al 2021 PNAS Fig1G,image_digitization,"Approximate integer percentages, not molecule fractions"
+1,96,4,0,0,0,4,Liang et al 2021 PNAS Fig1G,image_digitization,"Approximate integer percentages, not molecule fractions"
+3,47,28,12,12,0,53,Liang et al 2021 PNAS Fig1G,image_digitization,"Bar rounding may make percentages sum to 99"
+6,27,37,21,15,0,73,Liang et al 2021 PNAS Fig1G,image_digitization,"Approximate integer percentages, not molecule fractions"
+9,24,24,24,16,12,76,Liang et al 2021 PNAS Fig1G,image_digitization,"Approximate integer percentages, not molecule fractions"

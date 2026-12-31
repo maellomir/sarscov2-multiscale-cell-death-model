@@ -1,0 +1,26 @@
+axis_id,manifest_idx,module,param,status_code,v0,box_lo,box_hi,eff_lo,eff_hi,pt_idx,branch,is_bisect,val,fold_over_v0,d_prior_self,viable_frozen,n_fail_frozen,j_frozen,max_miss_frozen,worst_frozen,viable_reopt,n_fail_reopt,j_reopt,j_total_with_prior,max_miss_reopt,worst_reopt,top_compensators,n_evals,wall_s
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,1,left,0,0.001,0.4,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.584946
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,2,left,0,0.0011068867,0.44275468,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.825268
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,3,left,0,0.0012213035,0.48852139,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.59039
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,4,left,0,0.0013429897,0.53719588,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.535127
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,5,left,0,0.001471451,0.58858039,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.264374
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,6,left,0,0.0016058946,0.64235785,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.688056
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,7,left,0,0.0017451442,0.69805766,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.600867
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,8,left,0,0.0018875198,0.75500792,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.760094
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,9,left,0,0.0020306574,0.81226294,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.55702
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,10,left,0,0.0021711999,0.86847995,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.407347
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,11,left,0,0.0023041711,0.92166843,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.400019
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,12,left,0,0.0024212685,0.96850739,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,18.848378
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,13,center,0,0.0025,1,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,0
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,2,right,0,0.0030818425,1.232737,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,18.875228
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,3,right,0,0.0042616696,1.7046678,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.659241
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,4,right,1,0.0051758224,2.070329,0,1,1,0.12475801,0.12475801,burst_size,1,0,0,0,0,NONE,k_zbp1_syn_isgf3=0.741x; k_mpmlkl_deg=0.856x,129,2558.1301
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,5,right,1,0.0057039954,2.2815981,0,1,1,0.22358821,0.22358821,burst_size,1,1,0.010669179,0.010669179,0.010669179,time_to_commitment_viral,k_zbp1_syn_isgf3=0.741x; k_mpmlkl_deg=0.856x,131,2578.1089
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,6,right,0,0.0062860664,2.5144265,0,1,1,0.32262241,0.32262241,burst_size,1,1,0.041149926,0.041149926,0.041149926,time_to_commitment_viral,k_zbp1_syn_isgf3=0.549x; k_zna_syn_vrna=1.42x; k_adar1_deg_asting=0.741x,181,3249.7078
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,7,right,0,0.0097368361,3.8947344,0,1,1,0.77208506,0.77208506,burst_size,1,2,0.21427102,0.21427102,0.2033386,time_to_commitment_viral,k_zbp1_syn_isgf3=1.96x; k_zna_syn_vrna=1.19x; k_zbp1_syn_irf1=1.19x; k_mpmlkl_deg=0.856x,77,4874.9811
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,8,right,0,0.015703401,6.2813606,0,1,2,1.3183875,1.2749035,burst_size,1,5,0.54759636,0.54759636,0.32020204,time_to_commitment_viral,k_mlkl_act_anec=2.07x; k_zbp1_syn_isgf3=1.96x; k_zna_syn_vrna=1.19x; k_zbp1_syn_irf1=1.19x,77,4890.9203
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,9,right,0,0.026224514,10.489806,0,1,3,2.0044301,1.8614899,burst_size,1,5,0.59774673,0.59774673,0.41178793,time_to_commitment_viral,k_zna_syn_vrna=2.28x; k_zbp1_syn_irf1=2.17x; k_mlkl_act_anec=2.07x; K50_vrna_rep=0.509x,77,4552.0855
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,10,right,0,0.045170231,18.068092,0,1,6,14.15626,10,time_to_commitment_viral,1,9,1.1030294,1.1030294,0.4920876,time_to_commitment_viral,k_zna_syn_vrna=4.37x; k_zbp1_syn_irf1=2.17x; k_mlkl_act_anec=2.07x; K50_vrna_rep=0.509x,76,4467.7569
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,11,right,0,0.080009148,32.003659,0,1,7,16.472757,10,time_to_commitment_viral,1,5,1.6910792,1.6910792,0.91560357,vrna_accumulation_slowdown,k_zna_syn_vrna=16x; k_isgf3_asm=3.63x; k_zbp1_syn_irf1=2.17x; k_mlkl_act_anec=2.07x,76,5199.2475
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,12,right,0,0.14539691,58.158765,0,1,7,20.427038,10,time_to_commitment_viral,1,6,1.3905697,1.3905697,0.7039067,time_to_commitment_viral,k_zna_syn_vrna=59.8x; k_isgf3_asm=8.68x; K50_vrna_rep=0.23x; k_mlkl_act_anec=3.76x,76,4709.2549
+6,6,virus,k_vir_asm,calibrated_indirect,0.0025,0.001,1,0.001,1,13,right,0,0.27056756,108.22702,0,1,9,37.285902,14.972623,cxcl10_residual_no_stat1,1,7,1.9839771,1.9839771,0.75987939,time_to_commitment_viral,k_zna_syn_vrna=122x; k_isgf3_asm=5.22x; K50_vrna_rep=0.227x; k_zbp1_syn_isgf3=2.93x,76,4527.567

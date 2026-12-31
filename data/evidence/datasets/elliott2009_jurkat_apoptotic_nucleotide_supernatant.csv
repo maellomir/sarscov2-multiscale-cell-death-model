@@ -1,0 +1,13 @@
+analyte,treatment,time_h,cells_per_ml,value_nM,source_figure
+ATP,live,2,2000000,10.5,Fig 2b
+UTP,live,2,2000000,1.1,Fig 2b
+ATP,uvc,2,2000000,22.7,Fig 2b
+UTP,uvc,2,2000000,14.9,Fig 2b
+ATP,anti_Fas,2,2000000,58.6,Fig 2b
+UTP,anti_Fas,2,2000000,55.2,Fig 2b
+ATP,live,4,2000000,13.8,Fig 2b
+UTP,live,4,2000000,3.3,Fig 2b
+ATP,uvc,4,2000000,93.4,Fig 2b
+UTP,uvc,4,2000000,152.5,Fig 2b
+ATP,anti_Fas,4,2000000,134.8,Fig 2b
+UTP,anti_Fas,4,2000000,117.7,Fig 2b

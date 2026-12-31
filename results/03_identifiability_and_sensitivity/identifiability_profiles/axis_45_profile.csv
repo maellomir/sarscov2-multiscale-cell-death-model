@@ -1,0 +1,26 @@
+axis_id,manifest_idx,module,param,status_code,v0,box_lo,box_hi,eff_lo,eff_hi,pt_idx,branch,is_bisect,val,fold_over_v0,d_prior_self,viable_frozen,n_fail_frozen,j_frozen,max_miss_frozen,worst_frozen,viable_reopt,n_fail_reopt,j_reopt,j_total_with_prior,max_miss_reopt,worst_reopt,top_compensators,n_evals,wall_s
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,1,left,0,0,0,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.76343
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,2,left,0,3.5723617e-05,0.24636977,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.284597
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,3,left,0,4.2306978e-05,0.29177226,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.283743
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,4,left,0,4.9812536e-05,0.34353473,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.252744
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,5,left,0,5.8284821e-05,0.40196428,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.311715
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,6,left,0,6.7740121e-05,0.46717325,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.758647
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,7,left,0,7.8152602e-05,0.53898346,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.622823
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,8,left,0,8.943531e-05,0.61679524,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.712393
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,9,left,0,0.00010141306,0.69940042,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.691157
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,10,left,0,0.00011378033,0.78469192,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.498937
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,11,left,0,0.00012602456,0.86913492,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.276601
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,12,left,0,0.00013723737,0.94646464,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,19.163827
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,13,center,0,0.000145,1,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,0
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,14,right,0,0.00020515632,1.4148711,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.128588
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,15,right,0,0.00035120738,2.4221198,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.986603
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,16,right,0,0.0006691638,4.6149228,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.130194
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,17,right,0,0.0013827041,9.5358902,0,1,1,0.036848476,0.036848476,time_to_commitment_viral,1,0,0,0,0,NONE,k_zbp1_syn_isgf3=2.01x; k_zbp1_syn_irf1=0.497x,47,2262.8219
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,18,right,0,0.0030550106,21.069038,0,1,1,0.23940707,0.23940707,time_to_commitment_viral,1,0,0,0,0,NONE,k_zna_syn_vrna=0.497x; k_zbp1_syn_isgf3=2.01x; k_zbp1_syn_irf1=0.497x,18,1280.9108
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,19,right,0,0.0071516078,49.321433,0,1,1,0.3719027,0.3719027,time_to_commitment_viral,1,0,0,0,0,NONE,k_zna_syn_vrna=0.234x; k_zbp1_syn_isgf3=2.01x; k_zbp1_syn_irf1=0.497x,3,197.1707
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,20,right,0,0.017622658,121.53557,0,1,1,0.45874087,0.45874087,time_to_commitment_viral,1,0,0,0,0,NONE,k_zna_syn_vrna=0.106x; k_zbp1_syn_isgf3=2.01x; k_zbp1_syn_irf1=0.497x,3,196.51556
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,21,right,0,0.045486085,313.69714,0,1,1,0.51379591,0.51379591,time_to_commitment_viral,1,0,0,0,0,NONE,k_zna_syn_vrna=0.0556x; k_zbp1_syn_isgf3=2.01x; k_zbp1_syn_irf1=0.497x,3,195.39313
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,22,right,0,0.1225019,844.84071,0,1,1,0.54451678,0.54451678,time_to_commitment_viral,1,0,0,0,0,NONE,k_zna_syn_vrna=0.0556x; k_zbp1_syn_isgf3=2.01x; k_zbp1_syn_irf1=0.497x,2,105.30733
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,23,right,0,0.34316176,2366.6328,0,1,1,0.55886835,0.55886835,time_to_commitment_viral,1,0,0,0,0,NONE,k_zna_syn_vrna=0.0556x; k_zbp1_syn_irf1=0.247x; k_zbp1_syn_isgf3=2.01x,19,1390.2735
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,24,right,0,0.99726824,6877.712,0,1,1,0.56463563,0.56463563,time_to_commitment_viral,1,0,0,0,0,NONE,k_zna_syn_vrna=0.0556x; k_zbp1_syn_irf1=0.247x; k_zbp1_syn_isgf3=2.01x,2,105.2463
+45,45,caspase_switch,k_fadd_rec_azbp1,calibrated_indirect,0.000145,0,3,0,3,25,right,0,3,20689.655,0,1,1,0.56673695,0.56673695,time_to_commitment_viral,1,0,0,0,0,NONE,k_zna_syn_vrna=0.0556x; k_zbp1_syn_irf1=0.247x; k_zbp1_syn_isgf3=2.01x,2,109.60475

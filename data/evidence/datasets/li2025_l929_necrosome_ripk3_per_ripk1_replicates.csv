@@ -1,0 +1,31 @@
+analyte,time_h,immunoprecipitated,replicate,value,note
+RIP1_per_RIP3,0.0,Flag-MLKL,1,0.0,RIP1 below the detection limit; RIP3 itself was recovered
+RIP3_per_RIP1,0.0,Flag-MLKL,1,,RIP1 below the detection limit; RIP3 itself was recovered
+RIP1_per_RIP3,0.0,Flag-MLKL,2,0.0,RIP1 below the detection limit; RIP3 itself was recovered
+RIP3_per_RIP1,0.0,Flag-MLKL,2,,RIP1 below the detection limit; RIP3 itself was recovered
+RIP1_per_RIP3,0.0,Flag-MLKL,3,0.0,RIP1 below the detection limit; RIP3 itself was recovered
+RIP3_per_RIP1,0.0,Flag-MLKL,3,,RIP1 below the detection limit; RIP3 itself was recovered
+RIP1_per_RIP3,2.0,Flag-MLKL,1,0.0,RIP1 below the detection limit; RIP3 itself was recovered
+RIP3_per_RIP1,2.0,Flag-MLKL,1,,RIP1 below the detection limit; RIP3 itself was recovered
+RIP1_per_RIP3,2.0,Flag-MLKL,2,0.0,RIP1 below the detection limit; RIP3 itself was recovered
+RIP3_per_RIP1,2.0,Flag-MLKL,2,,RIP1 below the detection limit; RIP3 itself was recovered
+RIP1_per_RIP3,2.0,Flag-MLKL,3,0.0,RIP1 below the detection limit; RIP3 itself was recovered
+RIP3_per_RIP1,2.0,Flag-MLKL,3,,RIP1 below the detection limit; RIP3 itself was recovered
+RIP1_per_RIP3,3.5,Flag-MLKL,1,0.397655,
+RIP3_per_RIP1,3.5,Flag-MLKL,1,2.514743,
+RIP1_per_RIP3,3.5,Flag-MLKL,2,0.436728,
+RIP3_per_RIP1,3.5,Flag-MLKL,2,2.289755,
+RIP1_per_RIP3,3.5,Flag-MLKL,3,0.40408,
+RIP3_per_RIP1,3.5,Flag-MLKL,3,2.474757,
+RIP1_per_RIP3,5.5,Flag-MLKL,1,0.527365,
+RIP3_per_RIP1,5.5,Flag-MLKL,1,1.89622,
+RIP1_per_RIP3,5.5,Flag-MLKL,2,0.379949,
+RIP3_per_RIP1,5.5,Flag-MLKL,2,2.631932,
+RIP1_per_RIP3,5.5,Flag-MLKL,3,0.426113,
+RIP3_per_RIP1,5.5,Flag-MLKL,3,2.346795,
+RIP1_per_RIP3,7.0,Flag-MLKL,1,0.357191,
+RIP3_per_RIP1,7.0,Flag-MLKL,1,2.799623,
+RIP1_per_RIP3,7.0,Flag-MLKL,2,0.422069,
+RIP3_per_RIP1,7.0,Flag-MLKL,2,2.369281,
+RIP1_per_RIP3,7.0,Flag-MLKL,3,0.374722,
+RIP3_per_RIP1,7.0,Flag-MLKL,3,2.668645,

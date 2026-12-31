@@ -1,0 +1,29 @@
+axis_id,manifest_idx,module,param,status_code,v0,box_lo,box_hi,eff_lo,eff_hi,pt_idx,branch,is_bisect,val,fold_over_v0,d_prior_self,viable_frozen,n_fail_frozen,j_frozen,max_miss_frozen,worst_frozen,viable_reopt,n_fail_reopt,j_reopt,j_total_with_prior,max_miss_reopt,worst_reopt,top_compensators,n_evals,wall_s
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,1,left,0,0.01,0.007751938,0,1,4,2.8417025,1.5376952,tnf_alone_death_time,1,5,2.8079066,2.8079066,1.5130039,tnf_alone_death_time,k_c1_dis=0.909x; k_nfkb_act_aikk=1.1x; k_xiap_deg_momp=0.953x,77,1463.7513
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,2,left,0,0.017136175,0.013283857,0,1,4,2.6883018,1.5157271,tnf_alone_death_time,1,5,2.6486597,2.6486597,1.489195,tnf_alone_death_time,k_c1_dis=0.909x; k_nfkb_act_aikk=1.1x; k_xiap_deg_momp=0.953x,77,1511.2091
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,3,left,0,0.028873139,0.022382278,0,1,4,2.4766137,1.479858,tnf_alone_death_time,1,5,2.4292558,2.4292558,1.4503062,tnf_alone_death_time,k_c1_dis=0.909x; k_nfkb_act_aikk=1.1x; k_xiap_deg_momp=0.953x,77,1474.7557
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,4,left,0,0.047782672,0.037040831,0,1,4,2.2040613,1.4225059,tnf_alone_death_time,1,6,2.1107942,2.1107942,1.3569538,tnf_alone_death_time,k_ikk_act_c1=1.35x; k_c1_dis=0.909x; k_nfkb_act_aikk=1.1x; k_xiap_deg_momp=0.953x,77,1446.7945
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,5,left,0,0.077569008,0.060131014,0,1,4,1.8734636,1.3325757,tnf_alone_death_time,1,6,1.7528408,1.7528408,1.2523926,tnf_alone_death_time,k_ikk_act_c1=1.35x; k_c1_dis=0.909x; k_nfkb_act_aikk=1.1x; k_xiap_deg_momp=0.953x,77,1486.7874
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,6,left,0,0.12333312,0.095607069,0,1,3,1.4898535,1.1942916,tnf_alone_death_time,1,5,1.337999,1.337999,1.0928839,tnf_alone_death_time,k_ikk_act_c1=1.35x; k_c1_dis=0.909x; k_nfkb_act_aikk=1.1x; k_xiap_deg_momp=0.953x,76,1516.3616
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,3,left,0,0.19170002,0.14860466,0,1,2,1.055205,0.98943554,tnf_alone_death_time,1,4,0.95513379,0.95513379,0.92291406,tnf_alone_death_time,k_c1_dis=0.909x; k_nfkb_act_aikk=1.1x; k_xiap_deg_momp=0.953x,201,4416.6163
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,8,left,0,0.29058305,0.22525818,0,1,1,0.71577988,0.71577988,tnf_alone_death_time,1,1,0.71337906,0.71337906,0.71337906,tnf_alone_death_time,NONE,77,1468.0612
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,9,left,0,0.4281932,0.33193272,0,1,1,0.41013866,0.41013866,tnf_alone_death_time,1,1,0.40813743,0.40813743,0.40813743,tnf_alone_death_time,NONE,77,1471.5942
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,10,left,0,0.61063911,0.47336365,0,1,1,0.11529172,0.11529172,tnf_alone_death_time,1,1,0.11365988,0.11365988,0.11365988,tnf_alone_death_time,NONE,181,2539.5413
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,7,left,1,0.66071449,0.51218177,0,1,1,0.049248887,0.049248887,tnf_alone_death_time,1,1,0.049248887,0.049248887,0.049248887,tnf_alone_death_time,NONE,253,5787.1575
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,8,left,1,0.68727166,0.53276873,0,1,1,0.016185405,0.016185405,tnf_alone_death_time,1,1,0.016185405,0.016185405,0.016185405,tnf_alone_death_time,NONE,253,5774.5594
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,9,left,1,0.71489628,0.55418316,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.654026
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,10,left,0,0.83695375,0.64880135,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,14.794643
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,11,left,0,1.0886359,0.84390378,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,18.638021
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,12,center,0,1.29,1,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,0
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,2,right,0,1.3099067,1.0154315,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,19.091273
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,3,right,0,1.3413528,1.0398084,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.109217
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,4,right,0,1.3800574,1.0698119,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.261407
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,5,right,0,1.4249701,1.104628,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.453698
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,6,right,0,1.4756994,1.143953,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.741428
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,7,right,0,1.5321381,1.187704,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,17.65769
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,8,right,0,1.59434,1.2359225,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,17.719251
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,9,right,0,1.6624656,1.2887331,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,18.20472
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,10,right,0,1.7367562,1.3463226,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,18.077158
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,11,right,0,1.8175201,1.4089303,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.269502
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,12,right,0,1.9051262,1.476842,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,19.089848
+37,37,tnf_nfkb,k_ciap_syn_nfkb,calibrated_indirect,1.29,0.01,2,0.01,2,13,right,0,2,1.5503876,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,17.559412

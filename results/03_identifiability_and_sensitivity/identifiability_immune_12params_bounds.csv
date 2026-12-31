@@ -1,0 +1,13 @@
+manifest_idx,module,param,status_code,v0,prior_eff_lo,prior_eff_hi,scanned_3d_lo,scanned_3d_hi,pass_12of12_3d_lo,pass_12of12_3d_hi,lo_limiting_3d_gate,hi_limiting_3d_gate,max_abs_crn_delta_deaths,class_3d
+86,macrophage,K50_mac_act_damp,calibrated_bounded,20.0,,,1.0,3798.817,1.316199,27.95989,p_infected_given_apoptosis,neutrophil_tissue_density,1.25,two_sided_3d_gate_bounded
+87,macrophage,m_mac_il12_sec,calibrated_bounded,8.7e-06,,,2.71875e-07,20.0,2.71875e-07,20.0,NONE,NONE,0.17,nuisance_3d_invariant
+88,nk,tau_nk_half,calibrated_bounded,27.8,,,0.5,500.0,0.5,500.0,NONE,NONE,0.0,nuisance_3d_invariant
+89,nk,K50_nk_recog_ros,calibrated_bounded,300.0,,,0.001,1000.0,225.0,1000.0,ifn_ii_onset_mucosa,NONE,4.83,one_sided_3d_gate_bounded
+90,nk,n_nk_recog_ros,calibrated_bounded,1.0,,,0.5,6.0,1.33,6.0,ifn_ii_onset_mucosa,NONE,1.75,one_sided_3d_gate_bounded
+91,neutrophil,Q_neu_fms,calibrated_bounded,5.0,,,0.15625,50.0,0.15625,50.0,NONE,NONE,0.17,nuisance_3d_invariant
+92,neutrophil,tau_neu_vital_min,calibrated_bounded,1.0,,,0.03125,24.0,0.03125,24.0,NONE,NONE,1.17,nuisance_3d_invariant
+93,neutrophil,tau_neu_vital_max,calibrated_bounded,4.0,,,0.125,24.0,0.6123724,24.0,p_infected_given_apoptosis,NONE,1.0,one_sided_3d_gate_bounded
+94,mechanics,K50_chemotaxis,calibrated_bounded,0.002,,,1e-05,1.0,1e-05,0.05157519,NONE,p_infected_given_apoptosis,1.75,one_sided_3d_gate_bounded
+97,extracellular,k_endo_act,calibrated_bounded,0.45,,,0.01,10.0,0.05809475,10.0,neutrophil_tissue_density,NONE,0.75,one_sided_3d_gate_bounded
+98,extracellular,K50_endo_tnf,calibrated_bounded,0.02,,,0.0001,10.0,0.0001,10.0,NONE,NONE,0.0,nuisance_3d_invariant
+99,extracellular,K50_endo_damp,calibrated_bounded,4.0,,,0.01,200.0,0.01,32.61901,NONE,neutrophil_tissue_density,0.83,one_sided_3d_gate_bounded

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this model, database, or software, please cite the accompanying manuscript."
+title: "A multiscale hybrid model of regulated cell death during SARS-CoV-2 infection"
+type: software
+license: MIT
+authors:
+  - family-names: "Miroshnichenko"
+    given-names: "Maxim I."
+    affiliation: "Sirius University of Science and Technology"
+  - family-names: "Akberdin"
+    given-names: "Ilya R."
+    affiliation: "Sirius University of Science and Technology"
+date-released: "2026-12-31"

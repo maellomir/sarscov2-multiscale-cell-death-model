@@ -1,0 +1,12 @@
+# Python dependencies for postprocessing, statistical analysis, figure rendering,
+# and standalone interactive HTML/WebGL viewers.
+# Setup: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# System vector converter (for PDF/PNG export from SVG): librsvg2-bin (rsvg-convert)
+
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+pillow>=10.4
+pyyaml>=6.0
+imageio>=2.35
+imageio-ffmpeg>=0.5

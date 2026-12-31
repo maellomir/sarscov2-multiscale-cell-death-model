@@ -1,0 +1,7 @@
+param_col,rank_biserial,mann_whitney_p
+pyroptosis.k_gsdme_ins,0.6023106,0.006085805
+apoptosis.k_baxbak_act_tbid,0.5898689,0.00722139
+signaling.k_amda5_deact,0.4872251,0.02648778
+signaling.k_isgf3_dis,-0.5214397,0.01755803
+virus.k_vir_exp,-0.5592091,0.01087084
+apoptosis.k_prot_cleav_acasp3,-0.9195734,2.813712e-05

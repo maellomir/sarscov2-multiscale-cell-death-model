@@ -1,0 +1,4 @@
+time_h,value,dispersion,dispersion_type,n_subjects
+0.5,58,13,sem,4
+1.0,123,3,sem,4
+3.0,304,70,sem,6

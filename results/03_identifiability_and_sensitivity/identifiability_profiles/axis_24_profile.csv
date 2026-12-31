@@ -1,0 +1,29 @@
+axis_id,manifest_idx,module,param,status_code,v0,box_lo,box_hi,eff_lo,eff_hi,pt_idx,branch,is_bisect,val,fold_over_v0,d_prior_self,viable_frozen,n_fail_frozen,j_frozen,max_miss_frozen,worst_frozen,viable_reopt,n_fail_reopt,j_reopt,j_total_with_prior,max_miss_reopt,worst_reopt,top_compensators,n_evals,wall_s
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,1,left,0,0.05,0.1,0,1,1,0.07251096,0.07251096,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,n_vrna_rep=2.01x; k_casp8_flips_on=0.705x; k_snec_seed_rripk1=1.21x; k_c1_dis=1.21x,56,2777.7021
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,2,left,0,0.064535502,0.129071,0,1,1,0.046449255,0.046449255,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=0.497x; k_casp8_flips_on=0.705x; k_snec_seed_rripk1=1.21x; k_c1_dis=1.21x,2,32.278457
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,3,left,0,0.082632831,0.16526566,0,1,1,0.024722486,0.024722486,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,k_vrna_deg_avp=0.497x; k_casp8_flips_on=0.705x; k_snec_seed_rripk1=1.21x; k_c1_dis=1.21x,186,8428.761
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,4,left,0,0.10490814,0.20981627,0,1,1,0.0066884459,0.0066884459,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,K50_isgf3_inhib_vrna=0.741x,93,1925.778
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,5,left,1,0.10796207,0.21592414,0,1,1,0.0046994354,0.0046994354,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,n_vrna_rep=1.42x,2,32.758382
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,6,left,1,0.1111049,0.22220981,0,1,1,0.0027469618,0.0027469618,cxcl10_ratio_ifn_ii_vs_virus,1,0,0,0,0,NONE,n_vrna_rep=1.42x,103,4905.8882
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,7,left,1,0.1176677,0.23533541,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,18.409947
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,8,left,0,0.13197917,0.26395834,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,14.778602
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,9,left,0,0.16440875,0.32881749,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.780849
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,10,left,0,0.20261797,0.40523594,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,14.857342
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,11,left,0,0.24675688,0.49351375,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.03952
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,12,left,0,0.29651245,0.5930249,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.040755
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,13,left,0,0.35081403,0.70162806,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,15.064497
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,14,left,0,0.4073318,0.8146636,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,14.905212
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,15,left,0,0.46136804,0.92273608,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,18.628291
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,16,center,0,0.5,1,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,0
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,17,right,0,0.54186675,1.0837335,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,17.911663
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,18,right,0,0.61375026,1.2275005,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,21.99762
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,19,right,0,0.71262829,1.4252566,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,22.310322
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,20,right,0,0.84313492,1.6862698,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,21.182889
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,21,right,0,1.013143,2.026286,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,18.414461
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,22,right,0,1.2338491,2.4676982,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.172462
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,23,right,0,1.5206004,3.0412008,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,21.127415
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,24,right,0,1.8942383,3.7884767,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.320734
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,25,right,0,2.3830373,4.7660746,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.610319
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,26,right,0,3.0254319,6.0508638,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.572864
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,27,right,0,3.8738368,7.7476735,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,16.39836
+24,24,signaling,k_sting_act_cgamp,calibrated_indirect,0.5,0.05,5,0.05,5,28,right,0,5,10,0,1,0,0,0,NONE,1,0,0,0,0,NONE,NONE,1,17.227544

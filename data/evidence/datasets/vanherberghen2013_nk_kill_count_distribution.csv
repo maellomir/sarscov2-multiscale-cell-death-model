@@ -1,0 +1,6 @@
+quantity,value
+fraction_killing_none,0.49
+fraction_killing_three_or_more,0.20
+fraction_killing_five_or_more,0.056
+largest_number_of_kills,7
+mean_kills_per_cell,1.25
