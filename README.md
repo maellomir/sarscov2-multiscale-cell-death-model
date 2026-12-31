@@ -4,6 +4,13 @@ Standalone source code, primary literature parameterization database, simulation
 
 > **A multiscale hybrid model of regulated cell death during SARS-CoV-2 infection**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25831145.svg)](https://doi.org/10.5281/zenodo.25831145)
+
+**Interactive online viewers (GitHub Pages):**
+- [Multicellular tissue architecture diagram (Figure 1, S1 File)](https://maellomir.github.io/sarscov2-multiscale-cell-death-model/interactive_agent_scheme.html)
+- [Intracellular signaling and cell death network (Figure 2, S2 File)](https://maellomir.github.io/sarscov2-multiscale-cell-death-model/interactive_scheme.html)
+- [Interactive 3D outcome regime map (Figure 10, S3 File)](https://maellomir.github.io/sarscov2-multiscale-cell-death-model/interactive_phase_3d.html)
+
 ---
 
 ## Overview

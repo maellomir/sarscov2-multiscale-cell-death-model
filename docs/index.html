@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Viewers — Multiscale Hybrid Model of Regulated Cell Death During SARS-CoV-2 Infection</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --ink: #555555;
+      --text: #000000;
+      --border: #dddddd;
+      --indigo: #332288;
+      --teal: #44aa99;
+      --wine: #882255;
+      --card: #fafafa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Helvetica, Arial, "Nimbus Sans", "Liberation Sans", sans-serif;
+      line-height: 1.55;
+      padding: 40px 20px;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 24px;
+      line-height: 1.3;
+      margin: 0 0 8px 0;
+      color: var(--text);
+    }
+    .subtitle {
+      color: var(--ink);
+      font-size: 14px;
+      margin: 0 0 28px 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--indigo);
+      border-radius: 6px;
+      padding: 18px 20px;
+      transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card.teal { border-left-color: var(--teal); }
+    .card.wine { border-left-color: var(--wine); }
+    .card:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    }
+    .tag {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--indigo);
+      margin-bottom: 4px;
+    }
+    .card.teal .tag { color: #2b7a6d; }
+    .card.wine .tag { color: var(--wine); }
+    .card h2 {
+      font-size: 17px;
+      margin: 0 0 6px 0;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      font-size: 13px;
+      color: var(--ink);
+    }
+    footer a {
+      color: var(--indigo);
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>A multiscale hybrid model of regulated cell death during SARS-CoV-2 infection</h1>
+    <p class="subtitle">
+      Maxim I. Miroshnichenko and Ilya R. Akberdin &middot;
+      Department of Computational Biology, Scientific Center for Genetics and Life Sciences,
+      Sirius University of Science and Technology, Sochi, Russia
+    </p>
+
+    <div class="grid">
+      <a class="card" href="interactive_agent_scheme.html">
+        <div class="tag">S1 File &middot; Figure 1</div>
+        <h2>Interactive Multicellular Tissue Architecture Diagram</h2>
+        <p>
+          SBGN Process Description map of the stratified oropharyngeal epithelium, vascularized stroma,
+          resident and recruited leukocytes, and 11 extracellular reaction-diffusion fields with pan, zoom,
+          search, and pathway highlighting.
+        </p>
+      </a>
+
+      <a class="card teal" href="interactive_scheme.html">
+        <div class="tag">S2 File &middot; Figure 2</div>
+        <h2>Interactive Intracellular Signaling and Cell Death Network</h2>
+        <p>
+          Complete 84-equation epithelial ODE network in SBGN Process Description format covering receptor
+          trafficking, viral replication, MDA5 and cGAS-STING sensing, interferon signaling, TNFR1/NF-&kappa;B,
+          apoptosis, necroptosis, and pyroptosis.
+        </p>
+      </a>
+
+      <a class="card wine" href="interactive_phase_3d.html">
+        <div class="tag">S3 File &middot; Figure 10</div>
+        <h2>Interactive 3D Outcome Regime Map</h2>
+        <p>
+          Rotatable 3D parameter-space phase cube showing the four unsupervised mucosal infection outcome
+          regimes across viral replication, interferon signaling, and cell death threshold axes.
+        </p>
+      </a>
+    </div>
+
+    <footer>
+      Source code and database:
+      <a href="https://github.com/maellomir/sarscov2-multiscale-cell-death-model">GitHub</a>
+      &middot;
+      Archived release v1.0.0:
+      <a href="https://doi.org/10.5281/zenodo.25831145">Zenodo DOI 10.5281/zenodo.25831145</a>
+    </footer>
+  </main>
+</body>
+</html>
